@@ -12,11 +12,23 @@ import "../styles/global.css";
             content="Nazare is an AI agent harness that makes decisions you can trust."
         />
         <meta name="theme-color" content="#000000" />
+        <meta property="og:title" content="Nazare — Decisions You Can Trust" />
+        <meta
+            property="og:description"
+            content="Nazare is an AI agent harness that makes decisions you can trust."
+        />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content={new URL("/og.png", Astro.url)} />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content={new URL("/og.png", Astro.url)} />
         <title>Nazare — Decisions You Can Trust</title>
     </head>
-    <body class="min-h-screen bg-[#101010] font-mono text-white antialiased">
+    <body class="min-h-screen bg-[#101010] font-mono text-white antialiased p-6">
         <main class="w-full max-w-3xl">
-            <header class="w-full px-5 py-5">
+            <header class="w-full">
                 <h1 class="sr-only">Nazare</h1>
                 <pre
                     aria-hidden="true"
@@ -27,20 +39,20 @@ import "../styles/global.css";
 ██║╚██╗██║██╔══██║ ███╔╝  ██╔══██║██╔══██╗██╔══╝
 ██║ ╚████║██║  ██║███████╗██║  ██║██║  ██║███████╗
 ╚═╝  ╚═══╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝</pre>
-                <p class="mt-5 text-xl leading-none uppercase">
+                <p class="mt-4 text-xl leading-[1.25] uppercase">
                     AI agent harness that
                     <br />
                     makes decisions you can trust
                 </p>
             </header>
 
-            <p class="max-w-[42rem] px-5 text-lg leading-none">
+            <p class="max-w-[42ch] mt-4 text-base leading-[1.1]">
                 Nazare prevents LLMs from committing to decisions that are
                 under-researched or based entirely on assumptions by actively
                 challenging them and searching for evidence from reality.
             </p>
 
-            <footer class="px-5 py-10 text-xs uppercase">
+            <footer class="mt-6 text-xs uppercase">
                 <span class="block tracking-[0.1em] text-white/60">
                     Nazare / 2026
                 </span>

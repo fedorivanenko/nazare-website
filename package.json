@@ -11,11 +11,15 @@
 	"dependencies": {
 		"@astrojs/vercel": "^11.0.6",
 		"astro": "^7.2.3",
-		"resend": "^6.20.0"
+		"fontkit": "^2.0.4",
+		"resend": "^6.20.0",
+		"sharp": "^0.35.5"
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.10",
 		"@tailwindcss/vite": "^4.3.3",
+		"@types/fontkit": "^2.0.9",
+		"@types/node": "^26.6.6",
 		"tailwindcss": "^4.3.3",
 		"typescript": "^6.0.3"
 	}
