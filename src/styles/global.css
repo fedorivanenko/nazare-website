@@ -1,17 +1,5 @@
 @import "tailwindcss";
 
-@font-face {
-	font-family: "Server Mono";
-	font-style: normal;
-	font-weight: 400;
-	font-display: swap;
-	src: url("/fonts/ServerMono-Regular.woff2") format("woff2");
-}
-
-@theme inline {
-	--font-mono: "Server Mono", ui-monospace, monospace;
-}
-
 @layer base {
 	* {
 		box-sizing: border-box;
@@ -19,7 +7,7 @@
 
 	html {
 		font-size: 16px;
-		background: #000;
+		background: #101010;
 	}
 
 	body {

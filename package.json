@@ -6,7 +6,8 @@
 		"dev": "astro dev",
 		"build": "astro check && astro build",
 		"preview": "astro preview",
-		"typecheck": "astro check"
+		"typecheck": "astro check",
+		"og:video": "node scripts/og-video.ts"
 	},
 	"dependencies": {
 		"@astrojs/vercel": "^11.0.6",

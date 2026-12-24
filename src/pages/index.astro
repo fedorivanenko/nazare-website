@@ -2,6 +2,7 @@
 import "../styles/global.css";
 ---
 
+<!doctype html>
 <html lang="en">
     <head>
         <meta charset="utf-8" />
@@ -11,7 +12,7 @@ import "../styles/global.css";
             name="description"
             content="Nazare is an AI agent harness that makes decisions you can trust."
         />
-        <meta name="theme-color" content="#000000" />
+        <meta name="theme-color" content="#101010" />
         <meta property="og:title" content="Nazare — Decisions You Can Trust" />
         <meta
             property="og:description"
@@ -22,47 +23,40 @@ import "../styles/global.css";
         <meta property="og:image:type" content="image/png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
+        <meta
+            property="og:image:alt"
+            content="A breaking wave drawn with text characters"
+        />
+        <meta property="og:video" content={new URL("/og.mp4", Astro.url)} />
+        <meta property="og:video:type" content="video/mp4" />
+        <meta property="og:video:width" content="1200" />
+        <meta property="og:video:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:image" content={new URL("/og.png", Astro.url)} />
         <title>Nazare — Decisions You Can Trust</title>
     </head>
-    <body class="min-h-screen bg-[#101010] font-mono text-white antialiased p-6">
-        <main class="w-full max-w-3xl">
-            <header class="w-full">
-                <h1 class="sr-only">Nazare</h1>
-                <pre
-                    aria-hidden="true"
-                    class="overflow-x-auto text-[clamp(6px,1.55vw,12px)] leading-none"
-                >███╗   ██╗ █████╗ ███████╗ █████╗ ██████╗ ███████╗
-████╗  ██║██╔══██╗╚══███╔╝██╔══██╗██╔══██╗██╔════╝
-██╔██╗ ██║███████║  ███╔╝ ███████║██████╔╝█████╗
-██║╚██╗██║██╔══██║ ███╔╝  ██╔══██║██╔══██╗██╔══╝
-██║ ╚████║██║  ██║███████╗██║  ██║██║  ██║███████╗
-╚═╝  ╚═══╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝</pre>
-                <p class="mt-4 text-xl leading-[1.25] uppercase">
-                    AI agent harness that
-                    <br />
-                    makes decisions you can trust
-                </p>
-            </header>
+    <body class="overflow-hidden bg-[#101010] font-mono text-[#e7e8df]">
+        <header
+            class="pointer-events-none fixed top-6 left-6 text-base leading-none"
+        >
+            <h1 class="sr-only">Nazare</h1>
+            <a
+                href="mailto:hello@nazare.engineering"
+                class="pointer-events-auto inline-block border-b border-current/40 pb-0.5 transition-colors hover:border-current focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-current"
+            >
+                hello@nazare.engineering
+            </a>
+        </header>
+        <canvas
+            id="wave"
+            class="block h-dvh w-full touch-pinch-zoom"
+            role="img"
+            aria-label="Animated wave drawn with text characters"></canvas>
+        <script>
+            import { startWave } from "../scripts/wave";
 
-            <p class="max-w-[42ch] mt-4 text-base leading-[1.1]">
-                Nazare prevents LLMs from committing to decisions that are
-                under-researched or based entirely on assumptions by actively
-                challenging them and searching for evidence from reality.
-            </p>
-
-            <footer class="mt-6 text-xs uppercase">
-                <span class="block tracking-[0.1em] text-white/60">
-                    Nazare / 2026
-                </span>
-                <a
-                    href="mailto:f@nazare.engineering"
-                    class="mt-1.5 inline-block border-b border-white/40 pb-0.5 transition-colors hover:border-white focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-white"
-                >
-                    f@nazare.engineering
-                </a>
-            </footer>
-        </main>
+            const canvas = document.querySelector<HTMLCanvasElement>("#wave");
+            if (canvas) startWave(canvas);
+        </script>
     </body>
 </html>
