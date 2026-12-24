@@ -39,15 +39,28 @@ import "../styles/global.css";
     </head>
     <body class="overflow-hidden bg-[#101010] font-mono text-[#e7e8df]">
         <header
-            class="pointer-events-none fixed top-6 left-6 text-base leading-none"
+            class="pointer-events-none fixed top-6 left-6 flex flex-col items-start gap-3 text-base leading-none"
         >
             <h1 class="sr-only">Nazare</h1>
-            <p class="mb-3">We build AI agents</p>
+            <p>We build AI agents</p>
             <a
                 href="mailto:n@nazare.engineering"
-                class="pointer-events-auto inline-block border-b border-current/40 pb-0.5 transition-colors hover:border-current focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-current"
+                class="pointer-events-auto border-b border-current/40 pb-0.5 transition-colors hover:border-current focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-current"
             >
                 n@nazare.engineering
+            </a>
+            <a
+                href="https://github.com/nazare-engineering"
+                class="pointer-events-auto border-b border-current/40 pb-0.5 transition-colors hover:border-current focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-current"
+            >
+                github<svg
+                    aria-hidden="true"
+                    viewBox="0 0 10 10"
+                    class="ml-1.5 inline-block size-[0.65em] align-baseline"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    ><path d="M1 9L9 1M2 1H9V8"></path></svg>
             </a>
         </header>
         <canvas
